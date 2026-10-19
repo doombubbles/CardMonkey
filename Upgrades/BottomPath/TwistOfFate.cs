@@ -32,12 +32,12 @@ public class TwistOfFate : ModUpgrade<CardMonkey>
         var goldCard = redCard.Duplicate();
         goldCard.name = "WeaponModel_GoldCard";
         var r2gAlch = Game.instance.model.GetTower(TowerType.Alchemist, 0, 0, 4);
-        var increaseBloonWorthModel =
-            r2gAlch.GetAttackModels()[1].GetDescendant<IncreaseBloonWorthModel>().Duplicate();
+        var addBehaviorToBloonModel =
+            r2gAlch.GetAttackModels()[1].GetDescendant<AddBehaviorToBloonModel>().Duplicate();
         var filterOutTagModel = r2gAlch.GetDescendant<FilterOutTagModel>().Duplicate();
-        increaseBloonWorthModel.filter = filterOutTagModel;
+        addBehaviorToBloonModel.filter = filterOutTagModel;
         goldCard.projectile.collisionPasses = new[] { -1, 0 };
-        goldCard.projectile.AddBehavior(increaseBloonWorthModel);
+        goldCard.projectile.AddBehavior(addBehaviorToBloonModel);
         if (tower.appliedUpgrades.Contains(UpgradeID<WildCards>()))
         {
             goldCard.projectile.ApplyDisplay<GoldWildCardDisplay>();
