@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [1.2.21] - 2026-12-01
+
+- Fixed visuals for BTD6 v58
+
 ## [1.2.20] - 2026-10-19
 
 - Fixed for BTD6 v57
@@ -87,7 +91,8 @@ NOTE: This release requires Mod Helper v3.0, see the main page for stable downlo
 - Fixed Tower displays for newer BTD6
 - Changed tower outline color
 
-[unreleased]: https://github.com/doombubbles/CardMonkey/compare/1.2.20...HEAD
+[unreleased]: https://github.com/doombubbles/CardMonkey/compare/1.2.21...HEAD
+[1.2.21]: https://github.com/doombubbles/CardMonkey/compare/1.2.20...1.2.21
 [1.2.20]: https://github.com/doombubbles/CardMonkey/compare/1.2.19...1.2.20
 [1.2.19]: https://github.com/doombubbles/CardMonkey/compare/1.2.18...1.2.19
 [1.2.18]: https://github.com/doombubbles/CardMonkey/compare/1.2.17...1.2.18
